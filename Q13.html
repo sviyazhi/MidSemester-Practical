@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const weight = parseFloat(prompt("Enter your weight in kg:"));
+        const height = parseFloat(prompt("Enter your height in meters:"));
+        if (!isNaN(weight) && !isNaN(height) && height > 0) {
+            const bmi = weight / (height * height);
+            alert("Your BMI is: " + bmi.toFixed(2));
+        } else {
+            alert("Invalid input. Please enter valid numbers.");
+        }
+    </script>
+</body>
+</html>
